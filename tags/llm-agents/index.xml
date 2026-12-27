@@ -19,16 +19,14 @@
       <link>https://m1yan.github.io/posts/self_evolving_agents/</link>
       <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/self_evolving_agents/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对 2022–2026 年 Agent Self-Evolve（自进化智能体）相关论文的调研。主要参考两篇核心综述——&lt;a href=&#34;https://arxiv.org/abs/2507.21046&#34;&gt;A Survey of Self-Evolving Agents&lt;/a&gt;（Gao et al.）与 &lt;a href=&#34;https://arxiv.org/abs/2508.07407&#34;&gt;A Comprehensive Survey of Self-Evolving AI Agents&lt;/a&gt;（Fang et al.）——及其配套仓库 &lt;a href=&#34;https://github.com/CharlesQ9/Self-Evolving-Agents&#34;&gt;CharlesQ9/Self-Evolving-Agents&lt;/a&gt;、&lt;a href=&#34;https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents&#34;&gt;EvoAgentX/Awesome-Self-Evolving-Agents&lt;/a&gt;，以及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>智能体能通过反馈改进自己吗？从修改上下文、合成训练数据到重写自身代码，回顾四条自进化路线及其安全边界。</description>
     </item>
     <item>
       <title>Long-Horizon Agents: Harness, Learning, and Trust</title>
       <link>https://m1yan.github.io/posts/long_horizon_agents_survey/</link>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/long_horizon_agents_survey/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，主要整理自 &lt;a href=&#34;https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents&#34;&gt;RUC-NLPIR/Awesome-Long-Horizon-Agents&lt;/a&gt; 及其对应综述论文 &lt;em&gt;Towards Long-Horizon Agents: A Survey&lt;/em&gt;。文中涉及论文均尽量附原文链接，具体出处见文末 References。部分公式为对方法机制的抽象化表达，会在文中显式说明；若需引用具体方法细节，请以原始论文为准。&lt;/p&gt;</description>
+      <description>当任务持续数小时，智能体如何拆解目标、管理上下文，并在出错后恢复执行？</description>
     </item>
   </channel>
 </rss>

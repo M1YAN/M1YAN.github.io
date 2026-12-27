@@ -19,11 +19,7 @@
       <link>https://m1yan.github.io/posts/dash%E5%AE%9E%E9%AA%8C/</link>
       <pubDate>Wed, 17 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/dash%E5%AE%9E%E9%AA%8C/</guid>
-      <description>&lt;h2 id=&#34;dash系统搭建流程&#34;&gt;DASH系统搭建流程&lt;/h2&gt;
-&lt;h3 id=&#34;客户端搭建&#34;&gt;客户端搭建&lt;/h3&gt;
-&lt;p&gt;首先，用git命令将&lt;code&gt;dash.js&lt;/code&gt;下载到本地.&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; git clone https://github.com/Dash-Industry-Forum/dash.js.git
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;在dash.js目录下，编译运行&lt;code&gt;dash.js&lt;/code&gt;.&lt;/p&gt;</description>
+      <description>从客户端搭建到视频播放，记录 DASH 自适应流媒体系统的实验过程。</description>
     </item>
   </channel>
 </rss>

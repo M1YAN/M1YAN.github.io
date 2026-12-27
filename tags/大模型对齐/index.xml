@@ -19,16 +19,14 @@
       <link>https://m1yan.github.io/posts/llm_personalization/</link>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/llm_personalization/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近三年（2023.7–2026.7）LLM/Agent Personalization（个性化）相关论文的调研。主要参考两篇核心综述——&lt;a href=&#34;https://arxiv.org/abs/2503.17003&#34;&gt;A Survey on Personalized Alignment&lt;/a&gt;（Guan et al.）与 &lt;a href=&#34;https://arxiv.org/abs/2504.07070&#34;&gt;A Survey on Personalized and Pluralistic Preference Alignment in LLMs&lt;/a&gt;（Xie et al.）——及论文列表仓库 &lt;a href=&#34;https://github.com/liyongqi2002/Awesome-Personalized-Alignment&#34;&gt;liyongqi2002/Awesome-Personalized-Alignment&lt;/a&gt;，以及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>同一个问题，不同用户期待的答案可能截然不同。模型如何表示和学习个人偏好，又该怎样评估个性化的收益与风险？</description>
     </item>
     <item>
       <title>Rubric：大语言模型评估范式的结构化转向</title>
       <link>https://m1yan.github.io/posts/rubric_evaluation/</link>
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/rubric_evaluation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近两年（2024–2026）Rubric-based Evaluation（基于评分细则的评估方法）相关论文的调研。主要参考 &lt;a href=&#34;https://github.com/RUC-NLPIR/Rubrics_Survey&#34;&gt;RUC-NLPIR/Rubrics_Survey&lt;/a&gt;（《The Rules of the Game: A Survey of Rubrics for Large Language Models》）及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>把一个笼统的分数拆成可检查的标准。梳理评分细则的构建方法，以及它在强化学习、模型评估和个性化推荐中的应用。</description>
     </item>
   </channel>
 </rss>

@@ -19,10 +19,7 @@
       <link>https://m1yan.github.io/posts/video_generation/</link>
       <pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/video_generation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;全文为&lt;a href=&#34;https://lilianweng.github.io/posts/2024-04-12-diffusion-video/&#34;&gt;Weng, Lilian. (Apr 2024). Diffusion Models Video Generation. Lil’Log.&lt;/a&gt;的中文翻译版本。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;在过去几年里，扩散模型在图像合成方面显示出了优异的效果。现在，研究界已经开始着手一项更加艰巨的任务——将扩散模型用于视频生成。该任务可以看作是图像生成的超集，因为图像可以认为是1帧的视频，但是图像生成更加具有挑战性，原因如下：&lt;/p&gt;</description>
+      <description>译自 Lilian Weng 的视频生成综述。从图像扩散模型出发，看看如何生成跨帧连贯的视频。</description>
     </item>
   </channel>
 </rss>

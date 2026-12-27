@@ -19,8 +19,7 @@
       <link>https://m1yan.github.io/posts/llm_personalization/</link>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/llm_personalization/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近三年（2023.7–2026.7）LLM/Agent Personalization（个性化）相关论文的调研。主要参考两篇核心综述——&lt;a href=&#34;https://arxiv.org/abs/2503.17003&#34;&gt;A Survey on Personalized Alignment&lt;/a&gt;（Guan et al.）与 &lt;a href=&#34;https://arxiv.org/abs/2504.07070&#34;&gt;A Survey on Personalized and Pluralistic Preference Alignment in LLMs&lt;/a&gt;（Xie et al.）——及论文列表仓库 &lt;a href=&#34;https://github.com/liyongqi2002/Awesome-Personalized-Alignment&#34;&gt;liyongqi2002/Awesome-Personalized-Alignment&lt;/a&gt;，以及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>同一个问题，不同用户期待的答案可能截然不同。模型如何表示和学习个人偏好，又该怎样评估个性化的收益与风险？</description>
     </item>
   </channel>
 </rss>

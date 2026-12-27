@@ -19,8 +19,7 @@
       <link>https://m1yan.github.io/posts/rubric_evaluation/</link>
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/rubric_evaluation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近两年（2024–2026）Rubric-based Evaluation（基于评分细则的评估方法）相关论文的调研。主要参考 &lt;a href=&#34;https://github.com/RUC-NLPIR/Rubrics_Survey&#34;&gt;RUC-NLPIR/Rubrics_Survey&lt;/a&gt;（《The Rules of the Game: A Survey of Rubrics for Large Language Models》）及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>把一个笼统的分数拆成可检查的标准。梳理评分细则的构建方法，以及它在强化学习、模型评估和个性化推荐中的应用。</description>
     </item>
   </channel>
 </rss>

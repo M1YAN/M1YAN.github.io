@@ -19,117 +19,84 @@
       <link>https://m1yan.github.io/posts/llm_personalization/</link>
       <pubDate>Thu, 30 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/llm_personalization/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近三年（2023.7–2026.7）LLM/Agent Personalization（个性化）相关论文的调研。主要参考两篇核心综述——&lt;a href=&#34;https://arxiv.org/abs/2503.17003&#34;&gt;A Survey on Personalized Alignment&lt;/a&gt;（Guan et al.）与 &lt;a href=&#34;https://arxiv.org/abs/2504.07070&#34;&gt;A Survey on Personalized and Pluralistic Preference Alignment in LLMs&lt;/a&gt;（Xie et al.）——及论文列表仓库 &lt;a href=&#34;https://github.com/liyongqi2002/Awesome-Personalized-Alignment&#34;&gt;liyongqi2002/Awesome-Personalized-Alignment&lt;/a&gt;，以及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>同一个问题，不同用户期待的答案可能截然不同。模型如何表示和学习个人偏好，又该怎样评估个性化的收益与风险？</description>
     </item>
     <item>
       <title>Self-Evolving Agents：当 Agent 学会改进自己</title>
       <link>https://m1yan.github.io/posts/self_evolving_agents/</link>
       <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/self_evolving_agents/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对 2022–2026 年 Agent Self-Evolve（自进化智能体）相关论文的调研。主要参考两篇核心综述——&lt;a href=&#34;https://arxiv.org/abs/2507.21046&#34;&gt;A Survey of Self-Evolving Agents&lt;/a&gt;（Gao et al.）与 &lt;a href=&#34;https://arxiv.org/abs/2508.07407&#34;&gt;A Comprehensive Survey of Self-Evolving AI Agents&lt;/a&gt;（Fang et al.）——及其配套仓库 &lt;a href=&#34;https://github.com/CharlesQ9/Self-Evolving-Agents&#34;&gt;CharlesQ9/Self-Evolving-Agents&lt;/a&gt;、&lt;a href=&#34;https://github.com/EvoAgentX/Awesome-Self-Evolving-Agents&#34;&gt;EvoAgentX/Awesome-Self-Evolving-Agents&lt;/a&gt;，以及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>智能体能通过反馈改进自己吗？从修改上下文、合成训练数据到重写自身代码，回顾四条自进化路线及其安全边界。</description>
     </item>
     <item>
       <title>Long-Horizon Agents: Harness, Learning, and Trust</title>
       <link>https://m1yan.github.io/posts/long_horizon_agents_survey/</link>
       <pubDate>Fri, 24 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/long_horizon_agents_survey/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，主要整理自 &lt;a href=&#34;https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents&#34;&gt;RUC-NLPIR/Awesome-Long-Horizon-Agents&lt;/a&gt; 及其对应综述论文 &lt;em&gt;Towards Long-Horizon Agents: A Survey&lt;/em&gt;。文中涉及论文均尽量附原文链接，具体出处见文末 References。部分公式为对方法机制的抽象化表达，会在文中显式说明；若需引用具体方法细节，请以原始论文为准。&lt;/p&gt;</description>
+      <description>当任务持续数小时，智能体如何拆解目标、管理上下文，并在出错后恢复执行？</description>
     </item>
     <item>
       <title>Rubric：大语言模型评估范式的结构化转向</title>
       <link>https://m1yan.github.io/posts/rubric_evaluation/</link>
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/rubric_evaluation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文为个人技术笔记，整理自对近两年（2024–2026）Rubric-based Evaluation（基于评分细则的评估方法）相关论文的调研。主要参考 &lt;a href=&#34;https://github.com/RUC-NLPIR/Rubrics_Survey&#34;&gt;RUC-NLPIR/Rubrics_Survey&lt;/a&gt;（《The Rules of the Game: A Survey of Rubrics for Large Language Models》）及文中列出的原始论文，具体出处见文末 References。&lt;/p&gt;</description>
+      <description>把一个笼统的分数拆成可检查的标准。梳理评分细则的构建方法，以及它在强化学习、模型评估和个性化推荐中的应用。</description>
     </item>
     <item>
       <title>On-Policy Distillation: 重塑大模型后训练的新范式</title>
       <link>https://m1yan.github.io/posts/on_policy_distillation/</link>
       <pubDate>Fri, 03 Jul 2026 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/on_policy_distillation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;本文综合了 &lt;a href=&#34;https://thinkingmachines.ai/blog/on-policy-distillation/&#34;&gt;Thinking Machines Lab 的 On-Policy Distillation 博客&lt;/a&gt; 与 OPD 前沿技术综述的内容，系统梳理同策略蒸馏（OPD）的核心原理、工业实践与最新算法进展。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;大语言模型的能力并非一蹴而就——它们通常经历三个训练阶段：&lt;strong&gt;预训练（Pre-training）&lt;/strong&gt; 教会模型语言理解与世界知识；&lt;strong&gt;中间训练（Mid-training）&lt;/strong&gt; 注入领域知识；&lt;strong&gt;后训练（Post-training）&lt;/strong&gt; 引导出指令遵循、数学推理或对话等目标行为。后训练是将基础模型变成有用工具的关键一步，而同策略蒸馏（On-Policy Distillation, OPD）正在以更高的样本效率和更密集的监督信号，重新定义这一阶段的范式。&lt;/p&gt;</description>
+      <description>学生模型能否沿着自己生成的轨迹向教师学习？从分布偏移出发，理解同策略蒸馏。</description>
     </item>
     <item>
       <title>2025年终总结：在预设之外，跳入旷野</title>
       <link>https://m1yan.github.io/posts/2025-year-end-summary/</link>
       <pubDate>Tue, 30 Dec 2025 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/2025-year-end-summary/</guid>
-      <description>&lt;p&gt;一转眼又年末了，今年对我来说真的是很充实的一年：从年初忙忙碌碌在科研的门外摸索，到 8 月忐忑不安地参加保研夏令营，再到现在有了自己的第一份实习……现在回想起来，真的非常感恩这些机遇能够降临在我头上，也非常感激自己没有安于现状，伸出手努力触碰那些“自以为很遥远”的事情。&lt;/p&gt;</description>
+      <description>从年初在科研门外摸索，到八月参加保研夏令营，再到拥有第一份实习。回头看，那些曾经遥不可及的事情，一件件变成了现实。</description>
     </item>
     <item>
       <title>Diffusion Model for Video Generation</title>
       <link>https://m1yan.github.io/posts/video_generation/</link>
       <pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/video_generation/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;全文为&lt;a href=&#34;https://lilianweng.github.io/posts/2024-04-12-diffusion-video/&#34;&gt;Weng, Lilian. (Apr 2024). Diffusion Models Video Generation. Lil’Log.&lt;/a&gt;的中文翻译版本。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;在过去几年里，扩散模型在图像合成方面显示出了优异的效果。现在，研究界已经开始着手一项更加艰巨的任务——将扩散模型用于视频生成。该任务可以看作是图像生成的超集，因为图像可以认为是1帧的视频，但是图像生成更加具有挑战性，原因如下：&lt;/p&gt;</description>
+      <description>译自 Lilian Weng 的视频生成综述。从图像扩散模型出发，看看如何生成跨帧连贯的视频。</description>
     </item>
     <item>
       <title>2024年终总结</title>
       <link>https://m1yan.github.io/posts/2024%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</link>
       <pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/2024%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93/</guid>
-      <description>&lt;h2 id=&#34;序&#34;&gt;序&lt;/h2&gt;
-&lt;blockquote&gt;
-&lt;p&gt;I used to rule the world&lt;/p&gt;
-&lt;p&gt;Seas would rise when I gave the word&lt;/p&gt;
-&lt;p&gt;Now in the morning I sleep alone&lt;/p&gt;
-&lt;p&gt;Sweep the streets I used to own&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Viva La Vida&lt;/em&gt;&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+      <description>一首许久没听的歌，让我想起第一次还原魔方的瞬间。记下在大同、上海、日本和张家港的旅途，也记下这一年的学业与生活。</description>
     </item>
     <item>
       <title>What are Diffusion Models?</title>
       <link>https://m1yan.github.io/posts/diffusion-model/</link>
       <pubDate>Sat, 07 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/diffusion-model/</guid>
-      <description>&lt;blockquote&gt;
-&lt;p&gt;Update [2024.12.7]：增加条件生成以及潜在扩散模型的介绍。&lt;/p&gt;
-&lt;p&gt;Update [2024.12.11]：增加评估指标的对比以及超参数调整。&lt;/p&gt;
-&lt;p&gt;Update [2024.12.12]：增加对于扩散模型个性化生成微调方法的介绍&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2 id=&#34;生成模型&#34;&gt;生成模型&lt;/h2&gt;
-&lt;p&gt;目前主流的生成模型包括&lt;strong&gt;生成对抗模型 (GAN)&lt;/strong&gt;、&lt;strong&gt;变分自编码器 (VAE)&lt;strong&gt;和&lt;/strong&gt;基于流的模型 (Flow-based models)&lt;/strong&gt;。&lt;/p&gt;</description>
+      <description>理解扩散模型的加噪和去噪过程，探索条件生成、潜在扩散和个性化生成方法。</description>
     </item>
     <item>
       <title>DASH实验报告</title>
       <link>https://m1yan.github.io/posts/dash%E5%AE%9E%E9%AA%8C/</link>
       <pubDate>Wed, 17 Apr 2024 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/dash%E5%AE%9E%E9%AA%8C/</guid>
-      <description>&lt;h2 id=&#34;dash系统搭建流程&#34;&gt;DASH系统搭建流程&lt;/h2&gt;
-&lt;h3 id=&#34;客户端搭建&#34;&gt;客户端搭建&lt;/h3&gt;
-&lt;p&gt;首先，用git命令将&lt;code&gt;dash.js&lt;/code&gt;下载到本地.&lt;/p&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt; git clone https://github.com/Dash-Industry-Forum/dash.js.git
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;在dash.js目录下，编译运行&lt;code&gt;dash.js&lt;/code&gt;.&lt;/p&gt;</description>
+      <description>从客户端搭建到视频播放，记录 DASH 自适应流媒体系统的实验过程。</description>
     </item>
     <item>
       <title>2023年终总结</title>
       <link>https://m1yan.github.io/posts/2023%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A/</link>
       <pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/2023%E5%B9%B4%E7%BB%88%E6%8A%A5%E5%91%8A/</guid>
-      <description>别赶路，去感受路。.</description>
+      <description>别赶路，去感受路。回看这一年的京鄂之旅、社会实践与成长，想想一路上真正感受到了什么。</description>
     </item>
     <item>
       <title>极大似然技术编码译码</title>
       <link>https://m1yan.github.io/posts/%E6%9E%81%E5%A4%A7%E4%BC%BC%E7%84%B6%E6%8A%80%E6%9C%AF%E7%BC%96%E7%A0%81%E8%AF%91%E7%A0%81/</link>
       <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
       <guid>https://m1yan.github.io/posts/%E6%9E%81%E5%A4%A7%E4%BC%BC%E7%84%B6%E6%8A%80%E6%9C%AF%E7%BC%96%E7%A0%81%E8%AF%91%E7%A0%81/</guid>
-      <description>&lt;h2 id=&#34;1-实验环境&#34;&gt;1 实验环境&lt;/h2&gt;
-&lt;p&gt;语言：C++&lt;/p&gt;
-&lt;h2 id=&#34;2-实验内容&#34;&gt;2 实验内容&lt;/h2&gt;
-&lt;h3 id=&#34;21-编程实现--群码&#34;&gt;2.1 编程实现 $(m,n)$ 群码&lt;/h3&gt;
-&lt;h4 id=&#34;211-输入输出&#34;&gt;2.1.1 输入输出&lt;/h4&gt;
-&lt;p&gt;输入：$m,n$ 和一致性校验矩阵 $H$ 中的 $H_{m \times r}$ 部分，其中 $r=n-m$.&lt;/p&gt;
-&lt;p&gt;输出：所有的码字，按原码对应的十进制整数升序排列.&lt;/p&gt;</description>
+      <description>用 C&#43;&#43; 实现群码的编码与译码，从一致性校验矩阵出发计算码字。</description>
     </item>
     <item>
       <title>《AI时代：命运的抉择》</title>
